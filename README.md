@@ -17,7 +17,7 @@
 
 ### Summary
 
-Software engineer who designs and builds complete products: the APIs and data models underneath, the web and mobile apps on top, and the operations that keep them reliable in production. My core stack is C# and .NET, with TypeScript and Python where the product needs them. I publish my own apps as [Francis Inc Studios](https://play.google.com/store/apps/dev?id=8662250446418467929), with eleven on Google Play so far. I am currently building [NoteFusion](https://notefusion.studio) and am open to new projects and roles.
+Software engineer who designs and builds complete products: the APIs and data models underneath, the web and mobile apps on top, and the operations that keep them reliable in production. My core stack is C# and .NET, with TypeScript and Python where the product needs them. I founded and build [NoteFusion](https://notefusion.studio), a music transcription platform with 1,300+ users in 10+ countries, and I am open to new projects and roles.
 
 ### Tech stack
 
@@ -27,7 +27,7 @@ Software engineer who designs and builds complete products: the APIs and data mo
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| <img src="assets/notefusion.png" width="36" height="36" alt="NoteFusion" /><br/>**[NoteFusion](https://notefusion.studio)**<br/>[Website](https://notefusion.studio) · [Google Play](https://play.google.com/store/apps/details?id=com.notefusion.com) | Music transcription platform that converts singing, humming or a song link into Tonic Solfa and staff notation, with SATB parts, guided practice and an offline hymn library. | .NET 10 · Python ML · React Native · PostgreSQL |
+| <img src="assets/notefusion.png" width="36" height="36" alt="NoteFusion" /><br/>**[NoteFusion](https://notefusion.studio)**<br/>[Website](https://notefusion.studio) · [Google Play](https://play.google.com/store/apps/details?id=com.notefusion.com) | Music transcription platform that converts singing, humming or a song link into Tonic Solfa and staff notation, with SATB parts, guided practice and an offline hymn library. 1,300+ users in 10+ countries, 640+ active each month, and 900+ transcriptions a month at a 95% success rate. | .NET 10 · Python ML · React Native · PostgreSQL |
 | <img src="assets/after-round-1.png" width="36" height="36" alt="After Round 1" /><br/>**[After Round 1](https://afterround1.tech)**<br/>[Website](https://afterround1.tech) · [Google Play](https://play.google.com/store/apps/details?id=com.afterround1.com) | Real-time multiplayer game based on a Nigerian finger-count game, with matchmaking, bots, an in-game economy and a 16-level story mode. | .NET 10 · SignalR · Next.js · three.js · Redis |
 | <img src="assets/lucigra.png" width="36" height="36" alt="Lucigra" /><br/>**[Lucigra](https://play.google.com/store/apps/details?id=com.lucigra.app)**<br/>[Google Play](https://play.google.com/store/apps/details?id=com.lucigra.app) | Lays lettering, lessons or your own photos over the phone's camera view to trace onto real paper, with big signs split across sheets and photo-to-outline done on the device. | React Native · Expo · TypeScript · RevenueCat |
 | <img src="assets/heartpact.svg" width="36" height="36" alt="Heartpact" /><br/>**[Heartpact](https://play.google.com/store/apps/details?id=app.heartpact)**<br/>Formerly 2gether · [Google Play](https://play.google.com/store/apps/details?id=app.heartpact) | Android app for couples built around shared daily commitments, with on-device pose detection that counts exercise repetitions. | Kotlin · MediaPipe · .NET 10 · SignalR |
@@ -44,10 +44,11 @@ Most of these repositories are private. Access is available for review on reques
 
 | Role | Company | Period |
 | :--- | :--- | :--- |
+| Founder and Software Engineer | **NoteFusion**: music transcription platform on the web and Google Play | 2026 – Present |
 | Backend Developer / QA Tester | **Model Carbon Ltd**: Converge ERP for Heirs Technologies (UBA Group) | 2025 – 2026 |
 | Backend Developer | **Kuda MFB**: subscriptions, referral rewards and loyalty | 2025 |
 | .NET Developer | **X3 Lab**: APIs for a university edtech platform | 2025 |
 
 ### Education
 
-**B.Tech, Statistics**, Federal University of Technology, Akure
+**B.Tech, Statistics**, Federal University of Technology, Akure, 2026
