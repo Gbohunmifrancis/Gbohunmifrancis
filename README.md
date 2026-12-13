@@ -17,7 +17,7 @@
 
 ### Summary
 
-Software engineer who designs and builds complete products: the APIs and data models underneath, the web and mobile apps on top, and the operations that keep them reliable in production. My core stack is C# and .NET, with TypeScript and Python where the product needs them. I publish my own apps as [Francis Inc Studios](https://play.google.com/store/apps/dev?id=8662250446418467929), with twelve on Google Play so far. I am currently building [NoteFusion](https://notefusion.studio) and am open to new projects and roles.
+Software engineer who designs and builds complete products: the APIs and data models underneath, the web and mobile apps on top, and the operations that keep them reliable in production. My core stack is C# and .NET, with TypeScript and Python where the product needs them. I publish my own apps as [Francis Inc Studios](https://play.google.com/store/apps/dev?id=8662250446418467929), with eleven on Google Play so far. I am currently building [NoteFusion](https://notefusion.studio) and am open to new projects and roles.
 
 ### Tech stack
 
@@ -36,7 +36,7 @@ Software engineer who designs and builds complete products: the APIs and data mo
 | <img src="assets/sbz-farms.png" width="36" height="36" alt="SBZ Farms" /><br/>**[SBZ Farms](https://sbz-fms-web.vercel.app)**<br/>[Website](https://sbz-fms-web.vercel.app) · [Google Play](https://play.google.com/store/apps/details?id=com.sbzdevelopment.fms) | Operations platform for poultry farms covering inventory, production, sales, payroll and audit trails. | .NET 10 · CQRS · PostgreSQL |
 | <img src="assets/aria-ride.png" width="36" height="36" alt="Aria Ride" /><br/>**Aria Ride**<br/>In development | Carpooling for commuters in Nigeria, with verified drivers and riders, Paystack payments, boarding PINs, live trip tracking and daily driver payouts. | .NET 10 · React Native · Paystack · PostgreSQL |
 
-Also on Google Play: [Kerfline](https://play.google.com/store/apps/details?id=app.jobquote) · [Tallyback](https://play.google.com/store/apps/details?id=com.tallyback.com) · [Shey You Sabi?](https://play.google.com/store/apps/details?id=ng.sheyyousabi.app) · [Sweet Swap Kingdom](https://play.google.com/store/apps/details?id=tech.devfrancis.sweetswap) · [Merge Bistro](https://play.google.com/store/apps/details?id=tech.devfrancis.mergebistro) · [Food Truck Tycoon](https://play.google.com/store/apps/details?id=tech.devfrancis.foodtrucktycoon)
+Also on Google Play: [Kerfline](https://play.google.com/store/apps/details?id=app.jobquote) · [Tallyback](https://play.google.com/store/apps/details?id=com.tallyback.com) · [Sweet Swap Kingdom](https://play.google.com/store/apps/details?id=tech.devfrancis.sweetswap) · [Merge Bistro](https://play.google.com/store/apps/details?id=tech.devfrancis.mergebistro) · [Food Truck Tycoon](https://play.google.com/store/apps/details?id=tech.devfrancis.foodtrucktycoon)
 
 Most of these repositories are private. Access is available for review on request.
 
